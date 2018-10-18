@@ -9,3 +9,4 @@ Stop the server by closing the window or pressing CTRL+C
 
 ## Testing service workers
 Using chrome, you can test the service workers even if it is only on an HTTP website (normally not allowed). Follow these instructions to set it up: https://www.chromium.org/Home/chromium-security/deprecating-powerful-features-on-insecure-origins
+To view service worker errors, go to [chrome://serviceworker-internals/](chrome://serviceworker-internals/)
