@@ -1,3 +1,5 @@
+# **THIS CONTENT IS DEPRECIATED**
+
 ## Initial Summary
 Page banners are the banners at the top of most pages. They can contain headings, subtitles, paragraphs, and buttons.
 
