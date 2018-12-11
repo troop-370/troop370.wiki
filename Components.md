@@ -82,6 +82,7 @@ Note: Buttons should always go last
 ```
 ## Banners with extra vertical padding
 Extra padding can be applied to any banner by adding the `extra-padding-y` class to the `div` with the `container` class.
+[Learn more about padding](https://www.w3schools.com/css/css_padding.asp)
 ### Standard banner with extra vertical padding
 ```html
 <div class="banner extra-padding-y">
