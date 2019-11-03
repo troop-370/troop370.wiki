@@ -1,1 +1,1 @@
-Welcome to the troop370 wiki!
+Docs moved to https://docs.troop370atlanta.org/
