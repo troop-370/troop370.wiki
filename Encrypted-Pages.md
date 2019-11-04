@@ -1,1 +1,0 @@
-Docs moved to https://docs.troop370atlanta.org/protected-pages
