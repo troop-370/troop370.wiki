@@ -1,1 +1,0 @@
-Components docs moved to https://docs.troop370atlanta.org/ui-components
